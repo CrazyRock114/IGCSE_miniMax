@@ -1,6 +1,7 @@
 import type { Lesson } from '@/content/types'
 import { formatSigFigs } from '@/lib/units'
 import narration from './narration'
+import { g8ElectricityGuideData } from './g8ElectricityData'
 
 const lesson: Lesson = {
   slug: '4-2-1-electric-charge',
@@ -280,6 +281,8 @@ const lesson: Lesson = {
       },
     },
   ],
+
+  extras: [g8ElectricityGuideData],
 }
 
 export default lesson

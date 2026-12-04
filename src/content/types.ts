@@ -680,6 +680,7 @@ export type LessonExtra =
   | RadioactivityLabExtra
   | G8AcidsBasesGuideExtra
   | G8SaltsGuideExtra
+  | G8ElectricityGuideExtra
 
 /** What to show in the side panel when an organ is selected. */
 export interface AnatomyOrgan {
@@ -2371,4 +2372,37 @@ export interface G8SaltsGuideExtra {
   title: Bilingual
   hint: Bilingual
   sections: G8AcidsBasesSection[]
+}
+
+export interface G8AnswerTemplate {
+  id: string
+  question: Bilingual
+  badge: Bilingual
+  steps: Bilingual[]
+  markTip: Bilingual
+}
+
+export interface G8MisconceptionCard {
+  id: string
+  myth: Bilingual
+  verdict: Bilingual
+  truth: Bilingual
+  examTip: Bilingual
+}
+
+export interface G8ElectricityGuideExtra {
+  type: 'g8-electricity-guide'
+  id: string
+  title: Bilingual
+  hint: Bilingual
+  sections: G8AcidsBasesSection[]
+  answerTemplates: G8AnswerTemplate[]
+  misconceptionCards: G8MisconceptionCard[]
+  sandboxLink: {
+    url: string
+    badge: Bilingual
+    title: Bilingual
+    desc: Bilingual
+    cta: Bilingual
+  }
 }

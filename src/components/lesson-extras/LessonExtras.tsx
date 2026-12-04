@@ -65,6 +65,7 @@ import { TransformerLab } from './TransformerLab'
 import { RadioactivityLab } from './RadioactivityLab'
 import { G8AcidsBasesGuide } from './G8AcidsBasesGuide'
 import { G8SaltsGuide } from './G8SaltsGuide'
+import { G8ElectricityGuide } from './G8ElectricityGuide'
 
 const DnaHelix3D = lazy(() =>
   import('./DnaHelix3D').then((m) => ({ default: m.DnaHelix3D }))
@@ -254,5 +255,7 @@ function renderExtra(extra: LessonExtra) {
       return <G8AcidsBasesGuide extra={extra} />
     case 'g8-salts-guide':
       return <G8SaltsGuide extra={extra} />
+    case 'g8-electricity-guide':
+      return <G8ElectricityGuide extra={extra} />
   }
 }

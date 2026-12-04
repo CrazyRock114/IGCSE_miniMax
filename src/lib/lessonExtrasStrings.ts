@@ -1223,6 +1223,30 @@ export const G8_SALTS_GUIDE = {
   modalClose: { en: 'Close Preview', zh: '关闭全屏大图' } satisfies Bilingual,
 } as const
 
+export const G8_ELECTRICITY_GUIDE = {
+  headerTag: { en: 'Cambridge G8 Physics · Unit 3 (L1–L6) Intensive Guide', zh: '剑桥 G8 物理 · Unit 3 电学（L1–L6）原版精讲' } satisfies Bilingual,
+  selectModulePrompt: { en: 'Select a Lesson Module (Lessons 1–6) to Explore:', zh: '选择本周核心课时模块（L1–L6）进行精讲复习：' } satisfies Bilingual,
+  officialDiagramTitle: { en: 'Classroom PPT Original Teaching Diagram', zh: '课堂 PPT 原版核心教学示意图' } satisfies Bilingual,
+  clickToEnlarge: { en: '🔍 Click to view full high-res figure', zh: '🔍 点击查看高清大图' } satisfies Bilingual,
+  coreMechanismTitle: { en: 'Core Physics Principles & Formula Conversions', zh: '核心物理原理与公式换算要点' } satisfies Bilingual,
+  examTakeawayTitle: { en: 'Exam & High-Score Takeaway', zh: '高分铁律与避坑要点' } satisfies Bilingual,
+  checkpointQuizTitle: { en: 'Lesson Checkpoint Quiz', zh: '课时即时自测' } satisfies Bilingual,
+  checkAnswerBtn: { en: 'Check Answer', zh: '核对答案' } satisfies Bilingual,
+  answeredCorrect: { en: '✓ Correct! Spot-on physics reasoning.', zh: '✓ 完全正确！物理推理精准。' } satisfies Bilingual,
+  answeredIncorrect: { en: '✗ Not quite. Check the key principle and explanation!', zh: '✗ 回答有偏差，请结合上方原理再核对解析！' } satisfies Bilingual,
+  templatesHeading: { en: 'Full-Mark Explanation Templates (Exam Standard)', zh: '实验现象满分答题模板（考官给分标准）' } satisfies Bilingual,
+  templatesSubtitle: { en: 'Step-by-step phrasing required to score every mark on structured static electricity questions.', zh: '静电简答题逐点得分结构：按步骤写齐关键词即可拿满 3 分。' } satisfies Bilingual,
+  stepPrefix: { en: 'Step', zh: '第' } satisfies Bilingual,
+  stepSuffix: { en: '', zh: '步' } satisfies Bilingual,
+  misconceptionsHeading: { en: '4 High-Frequency G8 Misconception Diagnostics', zh: '4 道 G8 电学高频易错辨析卡' } satisfies Bilingual,
+  misconceptionsSubtitle: { en: 'Click any misconception card to reveal the exact physics correction and exam trap warning.', zh: '点击下方任意易错说法，展开物理真相与考官避坑提醒。' } satisfies Bilingual,
+  mythLabel: { en: 'Common Misconception', zh: '常见误区' } satisfies Bilingual,
+  revealTruthBtn: { en: 'Reveal Physics Correction', zh: '展开真相与避坑' } satisfies Bilingual,
+  hideTruthBtn: { en: 'Hide Correction', zh: '收起解析' } satisfies Bilingual,
+  examTrapLabel: { en: 'Examiner Warning:', zh: '考官避坑：' } satisfies Bilingual,
+  modalClose: { en: 'Close Preview', zh: '关闭全屏大图' } satisfies Bilingual,
+} as const
+
 
 
 
