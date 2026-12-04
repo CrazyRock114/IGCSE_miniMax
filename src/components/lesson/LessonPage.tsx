@@ -13,6 +13,7 @@ import { Equation } from './Equation'
 import { SimStage } from '@/sim/SimStage'
 import { NarrationPlayer } from '@/components/narration/NarrationPlayer'
 import { LessonExtras } from '@/components/lesson-extras/LessonExtras'
+import { EcosystemSimLinksCard } from '@/components/lesson-extras/EcosystemSimLinksCard'
 import { QuestionCard } from '@/components/assessment/QuestionCard'
 import { advanceLooping, useAnimationFrame } from '@/lib/useAnimationFrame'
 import { ui } from '@/lib/ui-strings'
@@ -186,6 +187,8 @@ function LessonView({ lesson, kernel }: { lesson: Lesson; kernel?: SimKernel | u
           <NarrationPlayer script={lesson.narration} onAction={applyParams} />
 
           {lesson.extras && lesson.extras.length > 0 && <LessonExtras extras={lesson.extras} />}
+
+          <EcosystemSimLinksCard subject={lesson.subject} slug={lesson.slug} />
 
           {lesson.equations.length > 0 && (
             <section className="space-y-3">
